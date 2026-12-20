@@ -2,7 +2,7 @@
 
 A free AI mock interviewer that runs entirely in your browser. It asks real interview questions, listens to your spoken answer through your microphone, grades it on a structured rubric, and tells you exactly what to fix — then hands you a full session report.
 
-**Live app:** https://fo-wajo.github.io/interview-drill/
+**Live app:** https://upscaspirant2027.github.io/interview-drill/
 
 ## Why
 
@@ -21,7 +21,7 @@ Mock interviews are one of the most expensive parts of interview prep — coachi
 It's a static site. Serve the folder with any static server, or open `index.html` after cloning:
 
 ```bash
-git clone https://github.com/fo-wajo/interview-drill
+git clone https://github.com/upscaspirant2027/interview-drill
 cd interview-drill
 python3 -m http.server 8000   # then open http://localhost:8000
 ```
