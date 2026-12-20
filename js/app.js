@@ -184,7 +184,7 @@ function heuristicEvaluate(text) {
   const good = star >= 2 ? "You framed the answer around situation and result." : n >= 60 ? "Enough substance to work with." : "You kept it concise.";
   const fix = n < 60 ? "Give a concrete example with a real outcome; aim for 60–150 words."
     : fillRatio > 0.06 ? `Cut filler words (${fill} detected); they read as hesitation.`
-    : star < 2 ? "Structure it: situation → what you did → result." : "Add one number or specific detail to make it land.";
+    : star < 2 ? "Structure it: situation → what you did → result." : numbers < 2 ? "Add one more number or specific detail to make it land." : "Tighten it: cut filler and land the result line.";
   const model = "Strong answers name one specific example, quantify the result, and close with what you learned or would repeat.";
   const oneLine = n < 60 ? "Too thin; add a concrete example." : star >= 2 ? "Structured; tighten filler." : "Add structure and one specific example.";
   return { score, good, fix, model, oneLine };
